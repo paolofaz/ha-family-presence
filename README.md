@@ -106,11 +106,8 @@ Starting with Home Assistant **2026.11**, the former HACS store is built into Ho
 
 [![Open this repository in Home Assistant](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=paolofaz&repository=ha-family-presence&category=integration)
 
-1. Open **Settings → Marketplace**.
-2. If Family Presence is not in the catalog, use **Add from link** (or the custom repository option) and provide `https://github.com/paolofaz/ha-family-presence` as an **Integration**.
-3. Install the latest stable release.
-4. Restart Home Assistant if requested.
-5. Open **Settings → Devices & services → Add integration**, search for **Family Presence**, and start the setup wizard.
+1. Open **Settings → Marketplace**, select **Add from link**, and enter `https://github.com/paolofaz/ha-family-presence`. Connect GitHub if prompted to add the custom repository.
+2. Open **Family Presence**, select **Install**, and follow the setup wizard.
 
 ### HACS (older Home Assistant installations — not certified)
 
